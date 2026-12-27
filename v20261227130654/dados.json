@@ -1,0 +1,20 @@
+{
+ "id": "v20261227130654",
+ "tema": "Formato: Vertical 9:16 | Duração: 40s (3 cenas: 0–13s, 13–27s, 27–40s).\nPersonagens fixos (seed/character lock):\nCHAR_BOY: menino ~8–10 anos, cabelo castanho bagunçado, camiseta listrada azul e branca (ou moletom azul quando especificado).\nCHAR_JESUS: homem ~30 anos, cabelo castanho ondulado, barba aparada, túnica creme e manto marrom.\nÁudio: PT-BR | VOX_BOY (adolescente/criança, curioso/emocionado) | VOX_JESUS (adulto calmo, grave na medida, acolhedor) | Trilha: piano + cordas suaves (-18dB sob a voz).\nLegendas: Centro-inferior, caixa alta em ganchos, destaque amarelo em palavras-chave, safe_margin para Shorts/Reels/TikTok.  {\n  \"id\": \"DAVI_GOLIAS\",\n  \"duration_sec\": 40,\n  \"bg_mood\": \"golden_sunset_valley\",\n  \"scenes\": [\n    {\n      \"t\": \"00:00-00:13\",\n      \"cam\": \"slow_push_in\",\n      \"visual\": \"CHAR_BOY holding a small stone looking at CHAR_JESUS, pointing to a giant shadow in a distant valley.\",\n      \"voice\": \"VOX_BOY\",\n      \"emotion\": \"anxious\",\n      \"narration\": \"Jesus, meu problema parece um gigante! Eu só tenho uma pedra na mão... como Davi teve coragem de encarar Golias?\",\n      \"overlay_top\": \"COMO DAVI VENCEU O GIGANTE?\"\n    },\n    {\n      \"t\": \"00:13-00:27\",\n      \"cam\": \"close_up_reaction\",\n      \"visual\": \"CHAR_JESUS smiling calmly, placing hand over CHAR_BOY's hand holding the stone.\",\n      \"voice\": \"VOX_JESUS\",\n      \"emotion\": \"firm_warm\",\n      \"narration\": \"Os soldados olharam para o tamanho de Golias e tremeram. Davi olhou para o meu tamanho e viu que o gigante era grande demais para errar.\",\n      \"overlay_mid\": \"ELE ERA GRANDE DEMAIS PARA ERRAR\"\n    },\n    {\n      \"t\": \"00:27-00:40\",\n      \"cam\": \"pull_back_golden_flare\",\n      \"visual\": \"CHAR_JESUS hand on CHAR_BOY shoulder; boy lifts chin with confident smile under golden sunbeams.\",\n      \"voice\": \"VOX_JESUS\",\n      \"emotion\": \"inspiring_cta\",\n      \"narration\": \"Você não precisa ser grande, só confiar em quem luta com você. Comente EU CREIO e siga o perfil!\",\n      \"cta\": \"COMENTE 'EU CREIO' | SIGA O PERFIL\"\n    }\n  ]\n}",
+ "estilo": "emocao",
+ "titulo": "O Menino e o Gigante",
+ "legenda": "O que você faria se enfrentasse um gigante? Compartilhe conosco nos comentários! 🙏 #Fé #Coragem #Deus #Gigante",
+ "falas": [
+  "Meu problema é como um gigante!",
+  "Davi derrotou Golias com uma pedra!",
+  "Eu sinto medo, mas quero ser corajoso!",
+  "O gigante é grande, mas Deus é maior!",
+  "Eu preciso de fé para vencer meus medos!",
+  "O que você faria se enfrentasse um gigante?",
+  "Eu escolheria confiar em Deus e não em mim mesmo!",
+  "E você, o que faria?",
+  "Compartilhe conosco nos comentários!"
+ ],
+ "criado": "2026-12-27T13:15:40",
+ "status": "previa"
+}
