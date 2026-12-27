@@ -1,0 +1,20 @@
+{
+ "id": "v20261227131813",
+ "tema": "Formato: Vertical 9:16 | Duração: 40s (3 cenas: 0–13s, 13–27s, 27–40s).\nPersonagens fixos (seed/character lock):\nCHAR_BOY: menino ~8–10 anos, cabelo castanho bagunçado, camiseta listrada azul e branca (ou moletom azul quando especificado).\nCHAR_JESUS: homem ~30 anos, cabelo castanho ondulado, barba aparada, túnica creme e manto marrom.\nÁudio: PT-BR | VOX_BOY (adolescente/criança, curioso/emocionado) | VOX_JESUS (adulto calmo, grave na medida, acolhedor) | Trilha: piano + cordas suaves (-18dB sob a voz).\nLegendas: Centro-inferior, caixa alta em ganchos, destaque amarelo em palavras-chave, safe_margin para Shorts/Reels/TikTok.   {\n  \"id\": \"SANSAO_FORCA\",\n  \"duration_sec\": 40,\n  \"bg_mood\": \"dusty_path_sunset\",\n  \"scenes\": [\n    {\n      \"t\": \"00:00-00:13\",\n      \"cam\": \"handheld_subtle\",\n      \"visual\": \"CHAR_BOY trying to lift a heavy stone, stopping tired and asking CHAR_JESUS.\",\n      \"voice\": \"VOX_BOY\",\n      \"emotion\": \"curious_tired\",\n      \"narration\": \"Jesus, Sansão era o homem mais forte do mundo... como ele perdeu tudo por causa de um erro tão bobo?\",\n      \"overlay_top\": \"POR QUE SANSÃO PERDEU A FORÇA?\"\n    },\n    {\n      \"t\": \"00:13-00:27\",\n      \"cam\": \"slow_push_in\",\n      \"visual\": \"Close on CHAR_JESUS sitting beside CHAR_BOY with compassionate expression, hand on shoulder.\",\n      \"voice\": \"VOX_JESUS\",\n      \"emotion\": \"gentle_wise\",\n      \"narration\": \"A força de Sansão nunca esteve no cabelo, estava na aliança comigo. Quando ele se distraiu, esqueceu da fonte.\",\n      \"overlay_mid\": \"A FORÇA ESTAVA NA ALIANÇA\"\n    },\n    {\n      \"t\": \"00:27-00:40\",\n      \"cam\": \"tilt_up_sky\",\n      \"visual\": \"CHAR_BOY looking toward golden horizon with renewed hope beside CHAR_JESUS.\",\n      \"voice\": \"VOX_JESUS\",\n      \"emotion\": \"hopeful_cta\",\n      \"narration\": \"Quando ele voltou a orar, eu ouvi. Nunca é tarde para recomeçar. Comente AMÉM e siga o perfil!\",\n      \"cta\": \"COMENTE 'AMÉM' | SIGA O PERFIL\"\n    }\n  ]\n}",
+ "estilo": "emocao",
+ "titulo": "A Força Perdida",
+ "legenda": "Descubra a história de Sansão! Comente abaixo o que você acredita sobre a segunda chance 🌟. #SegundaChance #Fé #Perdão #ForçaInterior",
+ "falas": [
+  "Sansão perdeu a força por um erro?",
+  "A força de Sansão estava na aliança?",
+  "Ele pode recuperar a força?",
+  "O que faz a força de alguém?",
+  "A fé é importante?",
+  "O perdão é possível?",
+  "A segunda chance é real?",
+  "O que você faria?",
+  "Você acredita na segunda chance?"
+ ],
+ "criado": "2026-12-27T13:27:45",
+ "status": "previa"
+}
